@@ -1,0 +1,13 @@
+int id=0;
+int id1=0;
+int id2=0;
+String token ='';
+int idDrug=0;
+int quantity=0;
+int idStore=0;
+int idUser=0;
+int idDrugs=0;
+int idStoreOrder=0;
+String nameC='';
+String myToken='';
+int idsss=0;
